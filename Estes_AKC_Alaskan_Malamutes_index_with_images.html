@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Estes AKC Alaskan Malamutes</title>
+  <meta name="description" content="Strong. Loyal. Majestic. DNA TESTED PARENTS. Family bred and raised Alaskan Malamutes." />
+  <style>
+    :root{
+      --bg:#f5f7fb; --card:#ffffff; --accent:#7aa8d9; --muted:#74809a; --wood:#e6dacf;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:linear-gradient(180deg,#eef6fb 0%, #f8fbff 100%); color:#10202b}
+    header{background:linear-gradient(90deg, rgba(255,255,255,0.85), rgba(245,247,250,0.9)); border-bottom:1px solid rgba(16,32,43,0.05); backdrop-filter:blur(4px)}
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:28px}
+    .brand{display:flex;align-items:center;gap:16px}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,#e9f2fb,#fff);display:grid;place-items:center;border:1px solid rgba(16,32,43,0.05);box-shadow:0 6px 18px rgba(10,22,30,0.06)}
+    .logo img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+    h1{font-size:22px;margin:0}
+    p.lead{margin:6px 0 0;color:var(--muted);font-size:14px}
+    nav{margin-top:16px}
+    nav a{margin-right:12px;text-decoration:none;color:#16324a;padding:8px 10px;border-radius:8px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:28px 0}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 24px rgba(13,28,36,0.06)}
+    .hero-left h2{font-size:28px;margin:6px 0}
+    .tagline{color:#0f1720;font-weight:700}
+    .cta{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .gallery-grid img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(16,32,43,0.08);margin-top:8px}
+    form button{margin-top:10px;padding:12px 14px;border-radius:10px;border:0;background:#1b6fb5;color:#fff;font-weight:700}
+    footer{border-top:1px solid rgba(16,32,43,0.04);padding:18px 0;margin-top:16px;background:transparent;text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <div class="logo"><img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=150&q=80" alt="Malamute logo"></div>
+      <div>
+        <h1>Estes AKC Alaskan Malamutes</h1>
+        <p class="lead">Strong. Loyal. Majestic. DNA TESTED PARENTS.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Family Bred & Raised Alaskan Malamutes</h2>
+        <p class="tagline">Snowy companions for life — raised with love and care in a family environment.</p>
+        <a href="#contact" class="cta">Contact Us</a>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=600&q=80" alt="Alaskan Malamute in snow" style="width:100%;border-radius:10px;">
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h3>Photo Gallery</h3>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=400&q=80" alt="Malamute puppy">
+        <img src="https://images.unsplash.com/photo-1558944351-c8d9f95b46b3?auto=format&fit=crop&w=400&q=80" alt="Adult malamute">
+        <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?auto=format&fit=crop&w=400&q=80" alt="Malamute in snow">
+        <img src="https://images.unsplash.com/photo-1611066526408-61ce4e27f1a7?auto=format&fit=crop&w=400&q=80" alt="Playful malamute">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact Us</h3>
+      <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <label>Message:</label>
+        <textarea name="message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Estes AKC Alaskan Malamutes | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
